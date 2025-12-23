@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        <title>Connexion</title>
+        <link rel="stylesheet" href="/css/connexion.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="logo">
+                <img src="/img/esc_ratio_43_2000px.png">
+            </div>
+            <div id="aligner" class="form-container">
+                <div class="wrapper">
+                    <div class="card-switch">
+                    <label class="switch">
+                        <input class="toggle" type="checkbox">
+                        <span class="slider"></span>
+                        <span class="card-side"></span>
+                        <div class="flip-card__inner">
+                            <div class="flip-card__front">
+                                <div class="title">Se connecter</div>
+                                <form class="flip-card__form">
+                                    <input type="email" id="email_connexion" placeholder="Email" name="email" class="flip-card__input">
+                                    <input type="password" id="motdepasse_connexion" placeholder="Mot de passe" name="password" class="flip-card__input">
+                                    <input type="button" class="flip-card__btn" onclick="connexion()" value="Connexion">
+                                </form>
+                            </div>
+                            <div class="flip-card__back">
+                                <div class="title">S'inscrire</div>
+                                <form class="flip-card__form">
+                                    <input type="name" placeholder="Pseudo" id="pseudo" class="flip-card__input">
+                                    <input type="date" placeholder="Date de naissance" id="naissance" class="flip-card__input">
+                                    <input type="email" placeholder="Email" id="email_inscription" class="flip-card__input">
+                                    <input type="password" placeholder="Mot de passe" id="motdepasse_inscription" class="flip-card__input">
+                                    <input type="button" class="flip-card__btn" onclick="inscription()" value="Inscription">
+                                </form>
+                            </div>
+                        </div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        <script src="/js/api.js"></script>
+        <script src="/js/connexion.js"></script>
+    </body>
+</html>

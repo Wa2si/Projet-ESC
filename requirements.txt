@@ -1,0 +1,8 @@
+aiosqlite
+bcrypt
+databases
+fastapi
+pydantic
+sqlalchemy
+timeout_decorator
+uvicorn
